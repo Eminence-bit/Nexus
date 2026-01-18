@@ -222,3 +222,8 @@ cache/
 # Assistant specific
 assistant_data/
 .assistant/
+# Nexus specific
+.nexus/
+nexus_data/
+config.production.toml
+*.nexus.log

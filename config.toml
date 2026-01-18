@@ -1,40 +1,93 @@
 # Nexus Configuration
+# Version: 0.1.0
 
 [daemon]
+# Global hotkey to activate Nexus (Windows key combinations)
 hotkey = "ctrl+alt+space"
+
+# Maximum number of concurrent tasks
 max_concurrent_tasks = 10
+
+# Startup delay in milliseconds (0 for immediate start)
 startup_delay_ms = 0
 
 [memory]
-storage_dir = "~/.assistant"
+# Directory for storing assistant data
+storage_dir = "~/.nexus"
+
+# Maximum history size in MB before compression
 max_history_size_mb = 100
+
+# Age in days after which data gets compressed
 compression_age_days = 30
 
 [performance]
+# Memory limits
 idle_memory_limit_mb = 10
 active_memory_limit_mb = 50
+
+# Context capture timeout in milliseconds
 context_capture_timeout_ms = 5
 
 [logging]
+# Logging level: trace, debug, info, warn, error
 level = "info"
+
+# Log format: json or text
 format = "json"
+
+# Maximum log file size in MB
 max_file_size_mb = 10
+
+# Number of rotated log files to keep
 rotation_count = 7
 
 [python]
+# Path to Python orchestrator
 orchestrator_path = "./orchestrator"
+
+# Enable lazy loading for faster startup
 lazy_load = true
 
-[llm]
+# LLM Configuration
 # Uncomment and configure your preferred LLM provider
+
+# OpenAI Configuration
+# [llm]
 # provider = "openai"
-# api_key = "your-api-key"
+# api_key = "your-openai-api-key"
 # model = "gpt-4"
+# max_tokens = 1000
+# temperature = 0.7
 
+# Anthropic Configuration  
 # [llm.anthropic]
-# api_key = "your-api-key"
+# api_key = "your-anthropic-api-key"
 # model = "claude-3-opus-20240229"
+# max_tokens = 1000
+# temperature = 0.7
 
+# Local Model Configuration (Ollama)
 # [llm.local]
 # base_url = "http://localhost:11434"
 # model = "llama2"
+# max_tokens = 1000
+# temperature = 0.7
+
+# Free Provider Configuration (Ollama Cloud)
+# [llm.ollama_cloud]
+# base_url = "https://api.ollama.ai"
+# model = "llama2"
+# api_key = "optional-api-key"
+
+# OpenRouter Configuration (Free tier available)
+# [llm.openrouter]
+# api_key = "your-openrouter-api-key"
+# model = "meta-llama/llama-2-7b-chat"
+# base_url = "https://openrouter.ai/api/v1"
+
+# Groq Configuration (Fast free inference)
+# [llm.groq]
+# api_key = "your-groq-api-key"
+# model = "llama2-70b-4096"
+# base_url = "https://api.groq.com/openai/v1"

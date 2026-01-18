@@ -8,6 +8,6 @@ for the Nexus personal assistant.
 __version__ = "0.1.0"
 
 from .router import CommandRouter
-from .workflows import WorkflowManager
+from .workflows import WorkflowManager, WorkflowDAGBuilder, WorkflowValidationError
 
-__all__ = ["CommandRouter", "WorkflowManager"]
+__all__ = ["CommandRouter", "WorkflowManager", "WorkflowDAGBuilder", "WorkflowValidationError"]

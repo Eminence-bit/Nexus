@@ -2,6 +2,11 @@
 name = "nexus-core"
 version = "0.1.0"
 edition = "2021"
+description = "High-performance Rust core for Nexus personal assistant"
+license = "MIT"
+repository = "https://github.com/yourusername/nexus"
+keywords = ["assistant", "automation", "windows", "rust", "pyo3"]
+categories = ["command-line-utilities", "api-bindings"]
 
 [lib]
 name = "nexus_core"
