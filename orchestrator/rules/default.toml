@@ -1,0 +1,21 @@
+# Default command rules
+
+[[rule]]
+pattern = "open (.*)"
+action = "launch_application"
+priority = 10
+
+[[rule]]
+pattern = "email (.*)"
+action = "send_email"
+priority = 5
+
+[[rule]]
+pattern = "organize files"
+action = "organize_files"
+priority = 5
+
+[[rule]]
+pattern = "search (.*)"
+action = "web_search"
+priority = 3

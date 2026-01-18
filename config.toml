@@ -1,0 +1,40 @@
+# Nexus Configuration
+
+[daemon]
+hotkey = "ctrl+alt+space"
+max_concurrent_tasks = 10
+startup_delay_ms = 0
+
+[memory]
+storage_dir = "~/.assistant"
+max_history_size_mb = 100
+compression_age_days = 30
+
+[performance]
+idle_memory_limit_mb = 10
+active_memory_limit_mb = 50
+context_capture_timeout_ms = 5
+
+[logging]
+level = "info"
+format = "json"
+max_file_size_mb = 10
+rotation_count = 7
+
+[python]
+orchestrator_path = "./orchestrator"
+lazy_load = true
+
+[llm]
+# Uncomment and configure your preferred LLM provider
+# provider = "openai"
+# api_key = "your-api-key"
+# model = "gpt-4"
+
+# [llm.anthropic]
+# api_key = "your-api-key"
+# model = "claude-3-opus-20240229"
+
+# [llm.local]
+# base_url = "http://localhost:11434"
+# model = "llama2"

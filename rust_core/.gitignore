@@ -1,0 +1,28 @@
+# Rust build artifacts
+/target/
+Cargo.lock
+
+# Python build artifacts
+/python/nexus_core.egg-info/
+/python/nexus_core/__pycache__/
+/python/nexus_core/*.so
+/python/nexus_core/*.pyd
+/python/nexus_core/*.dll
+*.pyc
+__pycache__/
+
+# Maturin build artifacts
+/dist/
+/build/
+*.whl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
