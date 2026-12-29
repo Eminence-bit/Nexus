@@ -335,10 +335,10 @@ class CommandRouter:
             if rule.matches(cmd):
                 score = rule.get_match_score(cmd)
                 
-                # Perfect match with high priority - return immediately
+                # Perfect match with high priority - finish the search.
                 if score == 1.0 and rule.priority >= best_priority:
-                    self._match_cache[cmd] = rule
-                    return rule
+                    best_rule = rule
+                    break
                 
                 # Better match found
                 if (rule.priority > best_priority or 
